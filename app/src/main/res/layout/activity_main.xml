@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:layout_marginTop="60dp"
+        android:background="@drawable/txt_style1"
+        android:gravity="center"
+        android:id="@+id/edtStatus"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:enabled="false"
+        android:hint="وضعیت اینترنت"
+        android:textColor="#000000"/>
+
+    <LinearLayout
+        android:gravity="center"
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    <EditText
+        android:background="@drawable/txt_style"
+        android:gravity="center"
+        android:id="@+id/edtTime"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:enabled="false"
+        android:hint="زمان سیستم"
+        android:layout_marginTop="12dp"
+        android:textColor="#000000"/>
+    </LinearLayout>
+</LinearLayout>
